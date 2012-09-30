@@ -1,4 +1,4 @@
 Welcome to the dj wiki!
 
-Articles
+## Articles
 [Walkthrough](https://github.com/bmillare/dj/wiki/Walkthrough)
