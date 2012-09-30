@@ -60,7 +60,7 @@ and put it in the `~/bin` directory
 
 ```bat
         @echo off
-	cd c:\Users\foouser\dj
+        cd c:\Users\foouser\dj
         c:\Users\foouser\bin\lein.bat repl
         :EOF
 ```
@@ -74,7 +74,9 @@ All projects must be in the `~/dj/usr/src` directory.
 1: Create directory `~/dj/usr/src/foo`
 2: Create a project file that looks like so:
 
+```clj
         (defproject foo "1.0")
+```
 
 *See [example project.clj](https://github.com/technomancy/leiningen/blob/preview/sample.project.clj) for more info*
 
