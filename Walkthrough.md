@@ -56,7 +56,7 @@ This will make it more convenient to launch a clojure repl. Let me know if you h
 
 and put it in the `~/bin` directory
 
-1 **WINDOWS: Create the text file `dj-repl` that looks something like so:
+1 **WINDOWS**: Create the text file `dj-repl` that looks something like so:
 
 ```bat
         @echo off
@@ -94,7 +94,7 @@ All projects must be in the `~/dj/usr/src` directory.
 
 REPL stands for READ, EVAL, PRINT, LOOP, since that is the code needed to build a command prompt that you can use.
 
-6: Use dj to add the project to the JVM classpath. With the command in the REPL `(dj.dependencies/resolve-project "foo")
+6: Use dj to add the project to the JVM classpath. With the command in the REPL `(dj.dependencies/resolve-project "foo")`
 
 The classpath is what the JVM uses to find all the packages it has access to. `dj.dependencies/resolve-project` will recursively determine and download all the dependencies of a given project, and it will add the packages (aka jar files) into JVM classpath dynamically at runtime.
 
