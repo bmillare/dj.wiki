@@ -4,3 +4,5 @@ Welcome to the dj wiki!
 [Installation Walkthrough](https://github.com/bmillare/dj/wiki/Installation-Walkthrough)
 
 [Emacs Setup](https://github.com/bmillare/dj/wiki/Emacs-Setup)
+
+[Eclipse Setup](https://github.com/bmillare/dj/wiki/Eclipse-Setup)
