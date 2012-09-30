@@ -1,13 +1,10 @@
 # Detailed Walkthrough
 
-The goal of this document is to help clojure beginners get up and
-running.
+The goal of this document is to help clojure beginners get up and running.
 
 ## Installing Git
 
-Git is the version control software we use to manage changes to our
-sourcecode. I recommend watching [this video](http://vimeo.com/14629850)
-for a good introduction.
+Git is the version control software we use to manage changes to our sourcecode. I recommend watching [this  video](http://vimeo.com/14629850) for a good introduction.
 
 1: Sign up for a github.com account.
 
@@ -21,26 +18,17 @@ Like `sudo apt-get install git`.
 
 ## Installing leiningen
 
-[leiningen2](https://github.com/technomancy/leiningen) provides the
-majority of the functionality you need to use clojure in practice and
-is a major building block of dj.
+[leiningen2](https://github.com/technomancy/leiningen) provides the majority of the functionality you need to use clojure in practice and is a major building block of dj.
 
-1 **LINUX**: You'll need to create a bin folder for all executables in
-your PATH, e.g. In a terminal run `mkdir ~/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.bashrc`
+1 **LINUX**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal run `mkdir ~/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.bashrc`
 
-1 **WINDOWS**: You'll need to create a bin folder for all executables
-in your PATH, e.g. In a terminal (open a terminal with hotkey Windows+R and type `cmd` and ENTER.)
-Then in the terminal, type `mkdir /Users/<foouser>/bin`
+1 **WINDOWS**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal (open a terminal with hotkey Windows+R and type `cmd` and ENTER.) Then in the terminal, type `mkdir /Users/<foouser>/bin`
 
-1 **MAC**: You'll need to create a bin folder for all executables
-in your PATH, e.g. In a terminal `mkdir /Users/<foouser>/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.profile`
+1 **MAC**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal `mkdir /Users/<foouser>/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.profile`
 
-2 **LINUX/MAC**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein)
+2 **LINUX/MAC**: Download the [install script]https://raw.github.com/technomancy/leiningen/preview/bin/lein)
 
-2 **WINDOWS**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein.bat)
-
-Also you'll need to download [wget](http://users.ugent.be/~bpuype/wget/) and place it in your
-`~/bin` directory
+2 **WINDOWS**: Download the [install script]https://raw.github.com/technomancy/leiningen/preview/bin/lein.bat) Also you'll need to download [WGET](http://users.ugent.be/~bpuype/wget/) and place it in your `~/bin` directory
 
 3: Change directories to the bin folder and run `lein self-install`.
 
@@ -56,9 +44,7 @@ Also you'll need to download [wget](http://users.ugent.be/~bpuype/wget/) and pla
 
 ## Install launcher script
 
-This will make it more convenient to launch a clojure repl. Let me
-know if you have a better method for starting a leiningen repl in the
-context of dj.
+This will make it more convenient to launch a clojure repl. Let me know if you have a better method for starting a leiningen repl in the context of dj.
 
 1 **LINUX/MAC**: Create the text file `dj-repl` that looks something like so:
 
@@ -87,7 +73,9 @@ All projects must be in the `~/dj/usr/src` directory.
         (defproject foo "1.0")
 
 *See [example project.clj](https://github.com/technomancy/leiningen/blob/preview/sample.project.clj) for more info*
+
 3: Create the src/bar directory `~/dj/usr/src/foo/src/bar`
+
 4: Create a sample clojure file `~/dj/usr/src/foo/src/bar/core.clj` like so:
 
         (ns bar.core)
