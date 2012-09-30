@@ -9,6 +9,7 @@ Download marmalade repository
 ```
 `M x package-refresh-contents`
 
+`M x install-package RET paredit`
 `M x install-package RET clojure-mode`
 
 `M x install-package RET auto-complete`
