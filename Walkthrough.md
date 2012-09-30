@@ -34,7 +34,7 @@ Like `sudo apt-get install git`.
 
 ## Installing dj
 
-1 **LINUX**: in a terminal clone dj with `cd ~/; git clone https://github.com/bmillare/dj`
+1 **LINUX**: in a terminal clone dj with `cd ~/; git clone git://github.com/bmillare/dj.git`
 
 2 **MAC/WINDOWS**: Open the github app for MAC/WINDOWS and login.
 
