@@ -72,6 +72,7 @@ Be sure to replace foouser with your actual user name.
 All projects must be in the `~/dj/usr/src` directory.
 
 1: Create directory `~/dj/usr/src/foo`
+
 2: Create a project file that looks like so:
 
 ```clj
