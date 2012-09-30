@@ -11,13 +11,13 @@ for a good introduction.
 
 1: Sign up for a github.com account.
 
-2 **LINUX*: Install git via your package manager software.
+2 **LINUX**: Install git via your package manager software.
 
 Like `sudo apt-get install git`.
 
-2 **MAC*: Install [git for mac](http://mac.github.com/)
+2 **MAC**: Install [git for mac](http://mac.github.com/)
 
-2 **WINDOWS*: Install [git for mac](http://windows.github.com/)
+2 **WINDOWS**: Install [git for mac](http://windows.github.com/)
 
 ## Installing leiningen
 
@@ -60,7 +60,7 @@ This will make it more convenient to launch a clojure repl. Let me
 know if you have a better method for starting a leiningen repl in the
 context of dj.
 
-1 **LINUX/MAC**: Create a text file that looks something like so:
+1 **LINUX/MAC**: Create the text file `dj-repl` that looks something like so:
 
         #!/bin/sh
         cd ~/dj/
@@ -68,7 +68,7 @@ context of dj.
 
 and put it in the `~/bin` directory
 
-1 **WINDOWS: Create a text file that looks something like so:
+1 **WINDOWS: Create the text file `dj-repl` that looks something like so:
 
         @echo off
 	cd c:\Users\foouser\dj
@@ -77,4 +77,30 @@ and put it in the `~/bin` directory
 
 Be sure to replace foouser with your actual user name.
 
-## Build a 
+## Build an example project
+
+All projects must be in the `~/dj/usr/src` directory.
+
+1: Create directory `~/dj/usr/src/foo`
+2: Create a project file that looks like so:
+
+        (defproject foo "1.0")
+
+*See [example project.clj](https://github.com/technomancy/leiningen/blob/preview/sample.project.clj) for more info*
+3: Create the src/bar directory `~/dj/usr/src/foo/src/bar`
+4: Create a sample clojure file `~/dj/usr/src/foo/src/bar/core.clj` like so:
+
+        (ns bar.core)
+        (defn my-function [] (println "hello world"))
+
+5: Start a dj-repl by typing in a command prompt `dj-repl`
+
+REPL stands for READ, EVAL, PRINT, LOOP, since that is the code needed to build a command prompt that you can use.
+
+6: Use dj to add the project to the JVM classpath. With the command in the REPL `(dj.dependencies/resolve-project "foo")
+
+The classpath is what the JVM uses to find all the packages it has access to. `dj.dependencies/resolve-project` will recursively determine and download all the dependencies of a given project, and it will add the packages (aka jar files) into JVM classpath dynamically at runtime.
+
+7: Load the `bar.core` namespace with `(require 'bar.core)` in the REPL.
+
+8: Test out function we made with `(bar.core/my-function)
