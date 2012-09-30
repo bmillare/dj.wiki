@@ -100,4 +100,4 @@ The classpath is what the JVM uses to find all the packages it has access to. `d
 
 7: Load the `bar.core` namespace with `(require 'bar.core)` in the REPL.
 
-8: Test out function we made with `(bar.core/my-function)
+8: Test out function we made with `(bar.core/my-function)`
