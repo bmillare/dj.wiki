@@ -26,9 +26,9 @@ Like `sudo apt-get install git`.
 
 1 **MAC**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal `mkdir /Users/<foouser>/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.profile`
 
-2 **LINUX/MAC**: Download the [install script]https://raw.github.com/technomancy/leiningen/preview/bin/lein)
+2 **LINUX/MAC**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein)
 
-2 **WINDOWS**: Download the [install script]https://raw.github.com/technomancy/leiningen/preview/bin/lein.bat) Also you'll need to download [WGET](http://users.ugent.be/~bpuype/wget/) and place it in your `~/bin` directory
+2 **WINDOWS**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein.bat) Also you'll need to download [WGET](http://users.ugent.be/~bpuype/wget/) and place it in your `~/bin` directory
 
 3: Change directories to the bin folder and run `lein self-install`.
 
