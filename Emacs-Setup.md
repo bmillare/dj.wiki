@@ -8,8 +8,11 @@ Download marmalade repository
 (package-initialize)
 ```
 `M x package-refresh-contents`
+
 `M x install-package RET clojure-mode`
+
 `M x install-package RET auto-complete`
+
 `M x install-package RET nrepl`
 
 [Hotkeys](https://github.com/kingtim/nrepl.el)
