@@ -49,9 +49,9 @@ This will make it more convenient to launch a clojure repl. Let me know if you h
 1 **LINUX/MAC**: Create the text file `dj-repl` that looks something like so:
 
 ```sh
-        #!/bin/sh
-        cd ~/dj/
-        lein repl
+#!/bin/sh
+cd ~/dj/
+lein repl
 ```
 
 and put it in the `~/bin` directory
@@ -59,10 +59,10 @@ and put it in the `~/bin` directory
 1 **WINDOWS**: Create the text file `dj-repl` that looks something like so:
 
 ```bat
-        @echo off
-        cd c:\Users\foouser\dj
-        c:\Users\foouser\bin\lein.bat repl
-        :EOF
+@echo off
+cd c:\Users\foouser\dj
+c:\Users\foouser\bin\lein.bat repl
+:EOF
 ```
 
 Be sure to replace foouser with your actual user name.
@@ -76,7 +76,7 @@ All projects must be in the `~/dj/usr/src` directory.
 2: Create a project file that looks like so:
 
 ```clj
-        (defproject foo "1.0")
+(defproject foo "1.0")
 ```
 
 *See [example project.clj](https://github.com/technomancy/leiningen/blob/preview/sample.project.clj) for more info*
@@ -86,8 +86,8 @@ All projects must be in the `~/dj/usr/src` directory.
 4: Create a sample clojure file `~/dj/usr/src/foo/src/bar/core.clj` like so:
 
 ```clj
-        (ns bar.core)
-        (defn my-function [] (println "hello world"))
+(ns bar.core)
+(defn my-function [] (println "hello world"))
 ```
 
 5: Start a dj-repl by typing in a command prompt `dj-repl`
