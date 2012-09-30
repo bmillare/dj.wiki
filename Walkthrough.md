@@ -14,7 +14,7 @@ Like `sudo apt-get install git`.
 
 2 **MAC**: Install [git for mac](http://mac.github.com/)
 
-2 **WINDOWS**: Install [git for mac](http://windows.github.com/)
+2 **WINDOWS**: Install [git for windows](http://windows.github.com/)
 
 ## Installing leiningen
 
