@@ -1,3 +1,5 @@
+## Installation
+
 Delete existing .emacs.d directory and install emacs24
 
 Download marmalade repository by running in an emacs buffer
