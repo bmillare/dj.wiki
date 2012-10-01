@@ -19,11 +19,19 @@ Download marmalade repository by running in an emacs buffer
 
 [Hotkeys](https://github.com/kingtim/nrepl.el)
 
-https://github.com/purcell/ac-nrepl
-
 Put in .emacs
 ```el
 (package-initialize)
 (add-to-list 'load-path "/foo/bar/dj/src/emacs/")
 (require 'dj)
 ```
+
+## Resources
+
+https://github.com/purcell/ac-nrepl
+
+https://github.com/kingtim/nrepl.el
+
+https://github.com/technomancy/clojure-mode
+
+https://github.com/auto-complete/auto-complete
