@@ -20,7 +20,7 @@ http://batsov.com/articles/2011/10/09/getting-started-with-emacs-24/
 
 Download marmalade repository by running in an emacs buffer
 
-```el
+```lisp
 (require 'package)
 (add-to-list 'package-archives
              '("marmalade" . "http://marmalade-repo.org/packages/"))
@@ -43,7 +43,7 @@ Download marmalade repository by running in an emacs buffer
 
 Put in .emacs
 
-```el
+```lisp
 (package-initialize)
 (add-to-list 'load-path "~/dj/src/emacs/")
 (require 'dj)
