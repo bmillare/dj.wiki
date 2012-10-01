@@ -5,6 +5,7 @@ This page will help a user get a basic usable emacs setup for using clojure.
 Delete existing .emacs.d directory and install emacs24
 
 Linux
+
 ```bash
 sudo apt-get remove `apt-cache search emacs | awk '{print $1}'` --purge
 sudo apt-get autoclean
@@ -18,12 +19,14 @@ sudo apt-get install emacs-snapshot
 http://batsov.com/articles/2011/10/09/getting-started-with-emacs-24/
 
 Download marmalade repository by running in an emacs buffer
+
 ```el
 (require 'package)
 (add-to-list 'package-archives
              '("marmalade" . "http://marmalade-repo.org/packages/"))
 (package-initialize)
 ```
+
 `M x package-refresh-contents`
 
 `M x package-install RET paredit`
@@ -39,6 +42,7 @@ Download marmalade repository by running in an emacs buffer
 [Hotkeys](https://github.com/kingtim/nrepl.el)
 
 Put in .emacs
+
 ```el
 (package-initialize)
 (add-to-list 'load-path "~/dj/src/emacs/")
