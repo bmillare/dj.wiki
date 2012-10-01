@@ -26,7 +26,7 @@ Download marmalade repository by running in an emacs buffer
 Put in .emacs
 ```el
 (package-initialize)
-(add-to-list 'load-path "/foo/bar/dj/src/emacs/")
+(add-to-list 'load-path "~/dj/src/emacs/")
 (require 'dj)
 ```
 
