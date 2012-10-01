@@ -1,3 +1,5 @@
+This page will help a user get a basic usable emacs setup for using clojure.
+
 ## Installation
 
 Delete existing .emacs.d directory and install emacs24
