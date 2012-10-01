@@ -1,6 +1,6 @@
 Delete existing .emacs.d directory and install emacs24
 
-Download marmalade repository
+Download marmalade repository by running in an emacs buffer
 ```el
 (require 'package)
 (add-to-list 'package-archives
@@ -22,9 +22,7 @@ https://github.com/purcell/ac-nrepl
 
 Put in .emacs
 ```el
- (require 'ac-nrepl)
- (add-hook 'nrepl-mode-hook 'ac-nrepl-setup)
- (add-hook 'nrepl-interaction-mode-hook 'ac-nrepl-setup)
- (eval-after-load "auto-complete"
-   '(add-to-list 'ac-modes 'nrepl-mode))
+(package-initialize)
+(add-to-list 'load-path "/foo/bar/dj/src/emacs/")
+(require 'dj)
 ```
