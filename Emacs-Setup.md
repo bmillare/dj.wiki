@@ -20,8 +20,9 @@ Mac
 
 Until aquamacs better supports the features of emacs24, you'll have to install emacs24 via macports.
 
-http://wikemacs.org/wiki/Installing_Emacs_on_OS_X
 https://www.macports.org/install.php
+
+http://wikemacs.org/wiki/Installing_Emacs_on_OS_X
 
 http://batsov.com/articles/2011/10/09/getting-started-with-emacs-24/
 
