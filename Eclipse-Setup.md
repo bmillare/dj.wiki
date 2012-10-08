@@ -50,6 +50,4 @@ This will need to be updated to be more dj friendly. For now this will do.
 
 http://code.google.com/p/counterclockwise/
 
-Keyboard shortcuts (Really useful)
-
-http://code.google.com/p/counterclockwise/wiki/EditorKeyBindingsFeatures
+[Keyboard shortcuts](http://code.google.com/p/counterclockwise/wiki/EditorKeyBindingsFeatures) (Really useful)
