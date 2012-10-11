@@ -75,7 +75,6 @@ Example complete .emacs file
 (package-initialize)
 (add-to-list 'load-path "C:/Users/Brent Millare/dj/src/emacs/")
 (require 'dj)
-(add-to-list 'auto-mode-alist '("\\.cu$" . c-mode))
 
 ;; Interface Color Scheme
 (when window-system
