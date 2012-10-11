@@ -65,7 +65,7 @@ c:\Users\foouser\bin\lein.bat repl
 :EOF
 ```
 
-Be sure to replace foouser with your actual user name.
+Be sure to replace foouser with your actual user name. Also, to make this easier to run, in the file browser, right click the script (e.g. right click dj-repl.bat), select `Send to -> Desktop (create shortcut)`. Then you can just double click the shortcut to start a nREPL session.
 
 ## Build an example project
 
