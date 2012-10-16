@@ -101,3 +101,14 @@ The classpath is what the JVM uses to find all the packages it has access to. `d
 7: Load the `bar.core` namespace with `(require 'bar.core)` in the REPL.
 
 8: Test out function we made with `(bar.core/my-function)`
+
+
+## (Alternative) Build an example project using leiningen
+
+All projects must be in the `~/dj/usr/src` directory.
+
+1: `cd ~/dj`
+
+2: `lein new --to-dir usr/src/foo`
+
+3: Follow instructions 3 and up from above.
