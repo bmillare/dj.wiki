@@ -109,6 +109,6 @@ All projects must be in the `~/dj/usr/src` directory.
 
 1: `cd ~/dj`
 
-2: `lein new --to-dir foo usr/src/foo`
+2: `lein new foo --to-dir usr/src/foo`
 
 3: Follow instructions 3 and up from above.
