@@ -6,12 +6,26 @@ Unfortunately, due to ambiguity caused by the inability to specify what version 
 
 I recommend creating a script for this as well.
 
-Linux:
+Linux/Mac:
 
 ```sh
+#!/bin/sh
 cd ~/dj
 lein with-profile database repl
 ```
+
+Windows:
+```sh
+@echo off
+
+g:
+
+cd g:\media\dj
+c:\Users\hara\bin\lein.bat with-profile database repl
+
+:EOF
+```
+
 
 ## Basic Usage
 
