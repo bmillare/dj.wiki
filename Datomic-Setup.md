@@ -85,7 +85,11 @@ user=> (d/q '[:find ?person3 :where [Alice :knows ?person1][Alice :knows ?person
 
 ## Binding other data structures
 
-Hashmaps can be bound with `\[\[?k ?v\]\]`.
+Hashmaps can be bound with 
+
+```
+[[?k ?v]]
+```
 
 A variable can be bound to each value in a sequence with `[?v ...]`.
 
