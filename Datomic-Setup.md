@@ -19,7 +19,7 @@ lein with-profile database repl
 (require '[datomic.api :as d])
 (def uri "datomic:mem://test")
 (def conn (d/connect uri))
-(def results (q '[:find ?e :where [?e :db/doc]] (d/db conn))
+(def results (q '[:find ?e :where [?e :db/doc]] (d/db conn)))
 ```
 
 ## Recommend Reading
