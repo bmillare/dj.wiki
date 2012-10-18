@@ -36,7 +36,7 @@ C:\Users\foo\bin\lein.bat with-profile database repl
 
 ## Clojure Data Example
 
-Instead of querying the database, you can query your own data.
+To make it easier to get started, instead of querying the database, you can query your own data.
 
 The fundamental concept for querying is the relation, an n-tuple (an ordered list of length n). Datomic databases only deal with 4-tuples, but querying supports tuples of any arity.
 
