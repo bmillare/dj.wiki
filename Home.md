@@ -6,3 +6,5 @@ Welcome to the dj wiki!
 [Emacs Setup](https://github.com/bmillare/dj/wiki/Emacs-Setup)
 
 [Eclipse Setup](https://github.com/bmillare/dj/wiki/Eclipse-Setup)
+
+[Datomic Setup](https://github.com/bmillare/dj/wiki/Datomic-Setup)
