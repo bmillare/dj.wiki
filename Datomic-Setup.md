@@ -42,6 +42,8 @@ C:\Users\foo\bin\lein.bat with-profile database repl
 
 [Watch this video for learning about querying](http://www.youtube.com/watch?v=bAilFQdaiHk)
 
+[Query reference to study after watching the video](http://docs.datomic.com/query.html)
+
 [In depth tutorial](http://docs.datomic.com/tutorial.html) This is the all-in-one reference to use. The code is unfortunately in Java and not clojure, but once you understand how to use the clojure api, you should be able to figure it out.
 
 For a more separated listing, see [the reference section](http://docs.datomic.com/)
