@@ -64,7 +64,11 @@ What if we want to ask people who are in a tragic situation, like someone who li
 
 `'[:find ?person :where [?person :likes ?hater][?hater :hates ?e]]`
 
-Querying that would return `#<HashSet [[Alice]]>`.
+Querying that would return
+
+```
+#<HashSet [[Alice]]>
+```
 
 Note that `?hater` isn't returned because we didn't include it in the `:find` part.
 
