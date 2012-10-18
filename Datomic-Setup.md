@@ -79,8 +79,7 @@ Let's create the network of friends first.
 From this topology, we would say Alice should probably get to know Dan since Alice's friends both know Dan.
 
 ```
-user=> (d/q '[:find ?person3 :where [Alice :knows ?person1][Alice :knows ?person2][?p
-erson1 :knows ?person3][?person2 :knows ?person3]] data)
+user=> (d/q '[:find ?person3 :where [Alice :knows ?person1][Alice :knows ?person2][?person1 :knows ?person3][?person2 :knows ?person3]] data)
 #<HashSet [[Dan]]>
 ```
 
