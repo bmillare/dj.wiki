@@ -62,7 +62,7 @@ The above query finds `?e`s that `:likes`. Since `?e` is in the first position, 
 
 What if we want to ask people who are in a tragic situation, like someone who likes someone who hates them back? We can do that with this query.
 
-`'[:find ?person :where [?person :likes ?hater][?hater :hates ?e]]`
+`'[:find ?person :where [?person :likes ?hater][?hater :hates ?person]]`
 
 Querying that would return
 
