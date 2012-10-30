@@ -77,9 +77,6 @@ Example complete .emacs file
 ;; author: Brent Millare
 ;;;;---------------------------------------------------------------------------
 
-;; Time .emacs startup time
-(defvar *emacs-load-start* (current-time))
-
 ;; Load common defaults
 (require 'cl)
 (require 'site-gentoo nil t)
@@ -138,10 +135,6 @@ Example complete .emacs file
  '(font-lock-warning-name-face ((t (:foreground "DarkOrange")))))
 
 (server-start)
-
-;; Add final message so using C-h l I can see if .emacs failed
-(message "My .emacs loaded in %ds" (destructuring-bind (hi lo ms) (current-time)
-                                     (- (+ hi lo) (+ (first *emacs-load-start*) (second *emacs-load-start*)))))
 
 (put 'downcase-region 'disabled nil)
 
