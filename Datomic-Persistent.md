@@ -1,5 +1,5 @@
-If you want to connect with to remote database with ssh, be sure to forward 3 ports
-4334, 4335, and 4336.
+If you want to connect with to remote database with ssh, be sure to forward 3 ports (e.g.
+4334, 4335, and 4336).
 
 ```lisp
 (require '[datomic.api :as d])
