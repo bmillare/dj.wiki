@@ -4,7 +4,7 @@ This page will help a user get a basic usable emacs setup for using clojure.
 
 Delete existing .emacs.d directory and install emacs24
 
-Linux
+Linux Ubuntu
 
 ```bash
 sudo apt-get remove `apt-cache search emacs | awk '{print $1}'` --purge
@@ -12,6 +12,17 @@ sudo apt-get autoclean
 sudo apt-get autoremove
 
 sudo add-apt-repository ppa:cassou/emacs
+sudo apt-get update
+sudo apt-get install emacs-snapshot
+```
+
+Linux Debian
+
+```bash
+wget -q -O - http://emacs.naquadah.org/key.gpg | sudo apt-key add -
+sudo nano -w /etc/apt/sources.list
+# deb http://emacs.naquadah.org/ unstable/
+# deb-src http://emacs.naquadah.org/ unstable/
 sudo apt-get update
 sudo apt-get install emacs-snapshot
 ```
