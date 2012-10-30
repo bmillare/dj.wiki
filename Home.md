@@ -8,3 +8,5 @@ Welcome to the dj wiki!
 [Eclipse Setup](https://github.com/bmillare/dj/wiki/Eclipse-Setup)
 
 [Datomic Setup](https://github.com/bmillare/dj/wiki/Datomic-Setup)
+
+[Datomic Free Setup](https://github.com/bmillare/dj/wiki/Datomic-Persistent)
