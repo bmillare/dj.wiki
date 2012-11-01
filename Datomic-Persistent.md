@@ -13,6 +13,28 @@ If you want to connect with to remote database with ssh, be sure to forward 3 po
 
 ## Transactions
 
+At transaction is a set of transaction statements. Where statements can be an addition or retraction of a fact, or an invocation of a data function.
+
+[:db/add entity-id attribute value]
+[:db/retract entity-id attribute value]
+[data-fn args*]
+
+A hashmap is a concise alternative to specify one or more :db/add operations.
+{:db/id entity-id
+attribute value
+attribute value
+...}
+
+entity-id can be a temporary id, an existing id already in the database, or an identifier for an entity already in the database. A temporary id gets resolved to an actual id when the transaction is processed. identifiers are basically keywords that function as an alias to the actual entity. This is used for attribute, partitions, etc entities.
+
+literal representation of temp-id
+
+#db/id[partition-name value*]
+
+Special function
+[:db.fn/retractEntity entity-id]
+
+For more details see
 http://docs.datomic.com/transactions.html
 
 ## Defining attributes
