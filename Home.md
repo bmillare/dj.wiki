@@ -9,4 +9,4 @@ Welcome to the dj wiki!
 
 [Datomic Setup](https://github.com/bmillare/dj/wiki/Datomic-Setup)
 
-[Datomic Free Setup](https://github.com/bmillare/dj/wiki/Datomic-Persistent)
+[Datomic Advanced](https://github.com/bmillare/dj/wiki/Datomic-Persistent)
