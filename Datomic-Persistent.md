@@ -30,7 +30,7 @@ attribute value
 ...}
 ```
 
-entity-id can be a temporary id, an existing id already in the database, or an identifier for an entity already in the database. A temporary id gets resolved to an actual id when the transaction is processed. identifiers are basically keywords that function as an alias to the actual entity. This is used for attribute, partitions, etc entities.
+entity-id can be a temporary id, an existing id already in the database, or an identifier for an entity already in the database. A temporary id gets resolved to an actual id when the transaction is processed. "identifiers" are basically keywords that function as an alias to the actual entity. This is used for attribute, partitions, etc entities. `:db/ident` attribute allows you to assign a keyword identifier to a given entity.
 
 literal representation of temp-id
 
@@ -71,4 +71,7 @@ can be:
 
 ## Partitions
 
-TODO
+Builtin Partitions
+`:db.part/db` system entities and schema definitions
+`:db.part/tx` transactions partitions
+`:db.part/user` experimentation
