@@ -75,3 +75,9 @@ Builtin Partitions
 `:db.part/db` system entities and schema definitions
 `:db.part/tx` transactions partitions
 `:db.part/user` experimentation
+
+```
+[{:db/id #db/id[:db.part/db],
+  :db/ident :communities,
+  :db.install/_partition :db.part/db}]
+```
