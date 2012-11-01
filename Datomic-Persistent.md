@@ -29,7 +29,7 @@ entity-id can be a temporary id, an existing id already in the database, or an i
 
 literal representation of temp-id
 
-#db/id[partition-name value*]
+`#db/id[partition-name value*]`
 
 Special function
 [:db.fn/retractEntity entity-id]
