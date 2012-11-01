@@ -36,8 +36,7 @@ literal representation of temp-id
 
 `#db/id[partition-name value*]`
 
-Special function
-[:db.fn/retractEntity entity-id]
+Special function `[:db.fn/retractEntity entity-id]`
 
 For more details see
 http://docs.datomic.com/transactions.html
