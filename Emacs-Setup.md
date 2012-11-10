@@ -4,6 +4,10 @@ This page will help a user get a basic usable emacs setup for using clojure.
 
 Delete existing .emacs.d directory and install emacs24
 
+Windows
+
+Just [download](http://ftp.gnu.org/pub/gnu/emacs/windows/) and extract the emacs24 binary
+
 Linux Ubuntu
 
 ```bash
