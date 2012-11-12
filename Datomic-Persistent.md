@@ -32,7 +32,7 @@ attribute value
 
 To make a transaction to the database, call `transact`.
 
-Example:
+Example: (Note a set is represented as a vector in this case)
 
 ```
 (d/transact [{:db/id #db/id[:db.part/db],
