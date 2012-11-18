@@ -7,6 +7,9 @@ Linux:
 for debian, `sudo apt-get install eclipse`
 
 Windows:
+
+[Download and extract eclipse for your architecture.](http://www.eclipse.org/downloads/)
+
 Mac:
 
 TODO
@@ -45,6 +48,22 @@ This will need to be updated to be more dj friendly. For now this will do.
 4. In a separate terminal, run dj-repl and note the port number that is printed.
 5. Click `Window -> Connect to REPL`. Copy paste the port number into port and click `OK`.
 6. I recommend closing the Welcome tab, and dragging the REPL tag on the right to the bottom panel.
+
+You can start editing the source files located in the tree in the Package Explorer.
+
+I also recommend clicking the `Clojure` menu and reading all the operations you can do.
+
+You can evaluate forms in the editor with:
+
+Windows:
+`Ctrl`+`Enter`
+
+Mac:
+`Cmd`+`Enter`
+
+Note, however, that the eclipse parser is not perfect and can only evaluate forms inside parenthesis (eg. `()`).
+
+If you want to evaluate atoms, vectors, or maps, you will need to input them into the repl directly or wrap it in a list -> `(list <whatever I want to output)`
 
 ## Resources
 
