@@ -68,7 +68,7 @@ So if `|` means thats where the cursor is,
   (+ |3 3))
 ```
 
-activating evaluation, will evaluate the whole `(defn ...)` form.
+activating evaluation will evaluate the whole `(defn ...)` form.
 
 If you want to evaluate a specific component, atom, vector or map, you need to select the region, then evaluate.
 
