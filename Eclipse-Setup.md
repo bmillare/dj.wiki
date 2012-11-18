@@ -55,15 +55,22 @@ I also recommend clicking the `Clojure` menu and reading all the operations you 
 
 You can evaluate forms in the editor with:
 
-Windows:
-`Ctrl`+`Enter`
+Windows: `Ctrl`+`Enter`
 
-Mac:
-`Cmd`+`Enter`
+Mac: `Cmd`+`Enter`
 
-Note, however, that the eclipse parser is not perfect and can only evaluate forms inside parenthesis (eg. `()`).
+Note, however, that without selecting anything, you evaluate whatever top-level list form you are in.
 
-If you want to evaluate atoms, vectors, or maps, you will need to input them into the repl directly or wrap it in a list -> `(list <whatever I want to output>)`
+So if `|` means thats where the cursor is,
+
+```
+(defn myfunc [x y]
+  (+ |3 3))
+```
+
+activating evaluation, will evaluate the whole `(defn ...)` form.
+
+If you want to evaluate a specific component, atom, vector or map, you need to select the region, then evaluate.
 
 ## Resources
 
