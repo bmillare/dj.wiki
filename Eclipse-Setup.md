@@ -63,7 +63,7 @@ Mac:
 
 Note, however, that the eclipse parser is not perfect and can only evaluate forms inside parenthesis (eg. `()`).
 
-If you want to evaluate atoms, vectors, or maps, you will need to input them into the repl directly or wrap it in a list -> `(list <whatever I want to output)`
+If you want to evaluate atoms, vectors, or maps, you will need to input them into the repl directly or wrap it in a list -> `(list <whatever I want to output>)`
 
 ## Resources
 
