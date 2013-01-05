@@ -62,6 +62,8 @@ Download marmalade repository by running in an emacs buffer
 
 `M x package-install RET ac-nrepl`
 
+`M x package-install RET undo-tree`
+
 [Hotkeys](https://github.com/kingtim/nrepl.el)
 
 Put in .emacs
