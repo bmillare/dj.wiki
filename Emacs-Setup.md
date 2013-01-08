@@ -89,6 +89,7 @@ Example complete .emacs file
 (package-initialize)
 (add-to-list 'load-path "C:/Users/Brent Millare/dj/src/emacs/")
 (require 'dj)
+(global-undo-tree-mode)
 
 ;; Interface Color Scheme
 (when window-system
