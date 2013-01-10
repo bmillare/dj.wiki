@@ -63,7 +63,7 @@ Note, however, that without selecting anything, you evaluate whatever top-level 
 
 So if `|` means thats where the cursor is,
 
-```
+```clojure
 (defn myfunc [x y]
   (+ |3 3))
 ```
