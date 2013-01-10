@@ -1,7 +1,7 @@
 If you want to connect with to remote database with ssh, be sure to forward 3 ports (e.g.
 4334, 4335, and 4336).
 
-```lisp
+```clojure
 (require '[datomic.api :as d])
 
 (def uri "datomic:free://localhost:4334/test")
@@ -15,7 +15,7 @@ If you want to connect with to remote database with ssh, be sure to forward 3 po
 
 At transaction is a set of transaction statements. Where statements can be an addition or retraction of a fact, or an invocation of a data function.
 
-```
+```clojure
 [:db/add entity-id attribute value]
 [:db/retract entity-id attribute value]
 [data-fn args*]
@@ -23,7 +23,7 @@ At transaction is a set of transaction statements. Where statements can be an ad
 
 A hashmap is a concise alternative to specify one or more :db/add operations.
 
-```
+```clojure
 {:db/id entity-id
 attribute value
 attribute value
@@ -34,7 +34,7 @@ To make a transaction to the database, call `transact`.
 
 Example: (Note a set is represented as a vector in this case)
 
-```
+```clojure
 (d/transact [{:db/id #db/id[:db.part/db],
               :db/ident :communities,
               :db.install/_partition :db.part/db}])
@@ -86,7 +86,7 @@ Builtin Partitions
 `:db.part/tx` transactions partitions
 `:db.part/user` experimentation
 
-```
+```clojure
 [{:db/id #db/id[:db.part/db],
   :db/ident :communities,
   :db.install/_partition :db.part/db}]
