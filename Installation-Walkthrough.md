@@ -75,7 +75,7 @@ All projects must be in the `~/dj/usr/src` directory.
 
 2: Create a project file that looks like so:
 
-```clj
+```clojure
 (defproject foo "1.0")
 ```
 
@@ -85,7 +85,7 @@ All projects must be in the `~/dj/usr/src` directory.
 
 4: Create a sample clojure file `~/dj/usr/src/foo/src/bar/core.clj` like so:
 
-```clj
+```clojure
 (ns bar.core)
 (defn my-function [] (println "hello world"))
 ```
