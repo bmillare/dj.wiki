@@ -27,7 +27,7 @@ C:\Users\foo\bin\lein.bat with-profile database repl
 
 ## Basic Usage
 
-```lisp
+```clojure
 (require '[datomic.api :as d])
 (def uri "datomic:mem://test")
 (def conn (d/connect uri))
@@ -76,7 +76,7 @@ Now a query for social networking sites. We want to expand people's networks by 
 
 Let's create the network of friends first.
 
-```
+```clojure
 (def data '[[Alice :knows Bob][Alice :knows Charlie][Bob :knows Dan][Charlie :knows Dan]])
 ```
 
@@ -91,7 +91,7 @@ user=> (d/q '[:find ?person3 :where [Alice :knows ?person1][Alice :knows ?person
 
 Hashmaps can be bound with 
 
-```
+```clojure
 [[?k ?v]]
 ```
 
