@@ -16,7 +16,7 @@ TODO
 
 ## Running Eclipse for first time
 
-You'll need to define a workspace for your first use. I recommend defining a separate one for clojure than one you use for all other projects. To interface with dj, I recommend setting it to `~/dj/usr/src`.
+You'll need to define a workspace for your first use. I recommend defining a separate one for clojure than one you use for all other projects. To interface with dj, I recommend setting it to `~/dj/usr/workspace`.
 
 ## Installing counter clockwise plugin
 
