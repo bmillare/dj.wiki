@@ -22,13 +22,13 @@ Like `sudo apt-get install git`.
 
 1 **LINUX**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal run `mkdir ~/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.bashrc`
 
-1 **WINDOWS**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal (open a terminal with hotkey Windows+R and type `cmd` and ENTER.) Then in the terminal, type `mkdir /Users/<foouser>/bin`
+1 **WINDOWS**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal (open a terminal with hotkey Windows+R and type `cmd` and ENTER.) Then in the terminal, type `mkdir \Users\%username%\bin` or `%homepath%\bin` (same thing) and add this folder to your PATH using windows UI (ie. on windows 7: Properties on (My )Computer then Advanced System Settings(on the left) then Advanced tab then Environment Variables button then User variables for user, New button, type PATH in Variable Name field and `%homepath%\bin;` in Variable value field(this will add to the already existing PATH from System variables below but only affects your currently logged in windows user) - you may need to restart any active/already running programs like cmd.exe to see this effect within them)
 
 1 **MAC**: You'll need to create a bin folder for all executables in your PATH, e.g. In a terminal `mkdir /Users/<foouser>/bin` and `echo "PATH=$PATH:~/bin:" >> ~/.profile`
 
 2 **LINUX/MAC**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein)
 
-2 **WINDOWS**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein.bat) Also you'll need to download [WGET](http://users.ugent.be/~bpuype/wget/) and place it in your `~/bin` directory
+2 **WINDOWS**: Download the [install script](https://raw.github.com/technomancy/leiningen/preview/bin/lein.bat) Also you'll need to download [WGET](http://users.ugent.be/~bpuype/wget/) and place it in your `%homepath%\bin` directory
 
 3: Change directories to the bin folder and run `lein self-install`.
 
