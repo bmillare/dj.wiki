@@ -35,9 +35,12 @@ To make a transaction to the database, call `transact`.
 Example: (Note a set is represented as a vector in this case)
 
 ```clojure
-(d/transact conn [{:db/id #db/id[:db.part/db],
-                   :db/ident :communities,
-                   :db.install/_partition :db.part/db}])
+(d/transact conn [{:db/id #db/id[:db.part/db]
+                   :db/ident :person/name
+                   :db/valueType :db.type/string
+                   :db/cardinality :db.cardinality/one
+                   :db/doc "A person's name"
+                   :db.install/_attribute :db.part/db}])
 ```
 
 entity-id can be a temporary id, an existing id already in the database, or an identifier for an entity already in the database. A temporary id gets resolved to an actual id when the transaction is processed. "identifiers" are basically keywords that function as an alias to the actual entity. This is used for attribute, partitions, etc entities. `:db/ident` attribute allows you to assign a keyword identifier to a given entity.
