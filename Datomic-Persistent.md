@@ -51,6 +51,14 @@ Special function `[:db.fn/retractEntity entity-id]`
 For more details see
 http://docs.datomic.com/transactions.html
 
+## Querying
+
+You will need to get an instance of the db from the connection.
+
+```clojure
+(d/q '{:find [?id] :where [[?id :attribute :value]]} (d/db conn))
+```
+
 ## Defining attributes
 
 In datomic, a schema must be specified for all existing attributes. A schema is merely a set of datums for each attribute. We must have preexisting attributes to do this.
