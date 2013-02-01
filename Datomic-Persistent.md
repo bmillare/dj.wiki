@@ -113,4 +113,4 @@ Builtin Partitions
 
 ## Typical Patterns for Schemas
 
-* You can use namespaces to associate an attribute with a particular partition. So for example, you can create the par
+* You can use namespaces to associate an attribute with a particular partition. So for example, you can create the partition `:person`, and then create the attribute `:person/age`.
