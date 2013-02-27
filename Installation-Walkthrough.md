@@ -2,6 +2,20 @@
 
 The goal of this document is to help clojure beginners get up and running.
 
+## Update Java
+
+Clojure benefits from the most recent version of Java. You should update your system if possible and ensure that the paths and environmental variables are set.
+
+For windows:
+
+[Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) the jdk for your system.
+
+You can try adjusting the java Environmental Settings via `Control Panel -> Java` for system and user, but if that doesn't work, you can also set them manually via (Right Click) `My Computer -> Properties -> Advanced System Settings -> Advanced Tab` and set JAVA_HOME to something like `C:\Program Files\Java\jdk1.7.0_09`.
+
+For Ubuntu 12.04 LTS:
+
+Follow this [link](http://thedaneshproject.com/posts/how-to-install-java-7-on-ubuntu-12-04-lts/)
+
 ## Installing Git
 
 Git is the version control software we use to manage changes to our sourcecode. I recommend watching [this  video](http://vimeo.com/14629850) for a good introduction.
