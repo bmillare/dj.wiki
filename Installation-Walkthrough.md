@@ -16,6 +16,14 @@ For **Ubuntu 12.04 LTS**:
 
 Follow this [link](http://thedaneshproject.com/posts/how-to-install-java-7-on-ubuntu-12-04-lts/)
 
+In summary, the steps are:
+
+`sudo add-apt-repository ppa:webupd8team/java`
+
+`sudo apt-get update`
+
+`sudo apt-get install oracle-java7-installer`
+
 ## Installing Git
 
 Git is the version control software we use to manage changes to our sourcecode. I recommend watching [this  video](http://vimeo.com/14629850) for a good introduction.
