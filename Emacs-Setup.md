@@ -50,7 +50,7 @@ Download marmalade repository by running in an emacs buffer
 (package-initialize)
 ```
 
-*For emacs beginners*: You will need to execute the above code in an emacs buffer. This means moving the cursor after each code bock, and typing `C-x, C-e`. (`C-x, C-e` means type `Ctrl+x`, release, now type `Ctrl+e`). Another emacs specific notation is `M-x`, where `M` can be either the `alt` key, or `Esc`. If you use `Esc`, you can release the key before pressing the next letter. If you use `alt`, you must hold the key while pressing the next letter.
+*For emacs beginners*: You will need to execute the above code in an emacs buffer. This means moving the cursor after each code bock, and typing `C-x, C-e`. (`C-x, C-e` means type `Ctrl+x`, release, now type `Ctrl+e`). Another emacs specific notation is `M-x`, where `M` can be either the `alt` key, or `Esc`. If you use `Esc`, you can release the key before pressing the next letter. If you use `alt`, you must hold the key while pressing the next letter. Also `RET` means the return key (enter key).
 
 `M x package-refresh-contents`
 
@@ -68,7 +68,7 @@ Download marmalade repository by running in an emacs buffer
 
 [Hotkeys](https://github.com/kingtim/nrepl.el)
 
-Put in .emacs
+Put in `.emacs`. For emacs beginners, `.emacs` is your configuration file. You need to put this in the home directory if you are a Linux or mac user. If you are a windows user, the file should be in `C:\Users\foouser\AppData\Roaming`.
 
 ```lisp
 (package-initialize)
