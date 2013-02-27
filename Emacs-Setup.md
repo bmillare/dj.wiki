@@ -149,6 +149,8 @@ Example complete .emacs file
 
 ```
 
+Make sure you modify the `load-path` line so it works on your system.
+
 ## Resources
 
 https://github.com/purcell/ac-nrepl
