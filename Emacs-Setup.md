@@ -66,6 +66,8 @@ Download marmalade repository by running in an emacs buffer
 
 `M x package-install RET undo-tree`
 
+Don't worry if you see a bunch of warnings, that's normal.
+
 [Hotkeys](https://github.com/kingtim/nrepl.el)
 
 Put in `.emacs`. *For emacs beginners*: `.emacs` is your configuration file. You need to put this in the home directory if you are a Linux or mac user. If you are a windows user, the file should be in `C:\Users\foouser\AppData\Roaming`.
