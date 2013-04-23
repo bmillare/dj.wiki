@@ -80,6 +80,14 @@ cd ~/dj/
 lein repl
 ```
 
+or if you want to integrate trampoline and a headless nrepl
+
+```sh
+#!/bin/sh
+cd ~/dj/
+lein with-profiles cljs,database trampoline repl :headless
+```
+
 and put it in the `~/bin` directory
 
 1 **WINDOWS**: Create the text file `dj-repl` that looks something like so:
