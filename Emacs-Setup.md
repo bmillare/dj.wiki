@@ -153,6 +153,17 @@ Example complete .emacs file
 
 Make sure you modify the `load-path` line so it works on your system.
 
+## emacsclient with nautilus
+
+```sh
+cp /usr/share/applications/default.list ~/.local/share/applications/defaults.list 
+grep 'gedit' /usr/share/applications/default.list >> ~/.local/share/applications/defaults.list 
+# remove extra lines that are not related to text editing
+# find replace gedit.desktop with emacsclient.desktop
+# copy paste emacsclient.desktop from /usr/share/applications/ to ~/.local/share/applications and modify to your needs
+```
+
+
 ## Resources
 
 https://github.com/purcell/ac-nrepl
