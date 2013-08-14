@@ -85,7 +85,7 @@ or if you want to integrate trampoline and a headless nrepl
 ```sh
 #!/bin/sh
 cd ~/dj/
-lein with-profiles cljs,database trampoline repl :headless
+lein with-profiles +cljs,+database trampoline repl :headless
 ```
 
 and put it in the `~/bin` directory
