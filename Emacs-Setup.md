@@ -60,9 +60,9 @@ Download marmalade repository by running in an emacs buffer
 
 `M x package-install RET auto-complete`
 
-`M x package-install RET nrepl`
+`M x package-install RET cider`
 
-`M x package-install RET ac-nrepl`
+`M x package-install RET ac-cider-compliment`
 
 `M x package-install RET undo-tree`
 
