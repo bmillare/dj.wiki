@@ -27,4 +27,4 @@ Execute in an emacs buffer
 (package-install 'undo-tree)
 ```
 
-Put in `.emacs`. *For emacs beginners*: `.emacs` is your configuration file. You need to put this in the home directory if you are a Linux or mac user. If you are a windows user, the file should be in `C:\Users\foouser\AppData\Roaming`.
+Windows users, the `.emacs` should be in `C:\Users\foouser\AppData\Roaming`.
